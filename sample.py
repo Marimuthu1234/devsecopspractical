@@ -47,6 +47,7 @@ def main():
 
     print("\nProgram completed successfully.")
 print("\nProgram updating with sub function.")
+print("\nProgram updating with Matrix function.")
 
 
 
