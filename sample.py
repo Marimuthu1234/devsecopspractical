@@ -46,6 +46,8 @@ def main():
     system_info()
 
     print("\nProgram completed successfully.")
+print("\nProgram updating with sub function.")
+
 
 
 if __name__ == "__main__":
